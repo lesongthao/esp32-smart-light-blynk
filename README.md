@@ -14,6 +14,7 @@
 ## <a name="table-of-contents"></a>Table of Contents
 
 - [Overview](#overview)
+- [Visual Preview](#visual-preview)
 - [Project Highlights](#project-highlights)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
@@ -33,6 +34,12 @@ This project implements a smart lighting controller using an ESP32 DevKit, an LD
 The controller supports both automatic and manual operation. In automatic mode, the light is switched on during a configured night time window or when ambient light is low. In manual mode, the user can control the light from the Blynk dashboard, and the system disables auto mode to respect the manual command.
 
 The project was originally built as a Wokwi simulation and can be used as a portfolio project for Embedded / IoT fresher applications.
+
+## <a name="visual-preview"></a>Visual Preview
+
+### Wokwi Simulation Circuit
+
+![Wokwi ESP32 smart light simulation](docs/images/wokwi-simulation.jpg)
 
 ## <a name="project-highlights"></a>Project Highlights
 
