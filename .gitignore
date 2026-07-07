@@ -1,0 +1,16 @@
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Local IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Do not commit private credentials if you create local config backups
+secrets.h
+config.local.h
